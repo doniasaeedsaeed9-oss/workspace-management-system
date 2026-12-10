@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1100</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Workspace Management System</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow {
+    background-color: #F1F4F8;
+}
+
+QWidget#centralwidget {
+    background-color: #F1F4F8;
+}
+
+QFrame#loginCard {
+    background-color: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 18px;
+}
+
+QLabel {
+    color: #344054;
+    font-size: 14px;
+}
+
+QLabel#label {
+    color: #173B57;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+QLabel#subtitleLabel {
+    color: #8492A6;
+    font-size: 13px;
+}
+
+QLabel#label_2, QLabel#label_3 {
+    color: #344054;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+QLineEdit {
+    background-color: #F8FAFC;
+    border: 1px solid #DCE3EB;
+    border-radius: 9px;
+    padding: 12px;
+    font-size: 14px;
+    color: #26354A;
+}
+
+QLineEdit:focus {
+    background-color: white;
+    border: 2px solid #248C91;
+}
+
+QPushButton#pushButton {
+    background-color: #248C91;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+QPushButton#pushButton:hover {
+    background-color: #1B7075;
+}
+
+QStatusBar {
+    background-color: #F1F4F8;
+}
+   </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QFrame" name="loginCard">
+    <property name="geometry">
+     <rect>
+      <x>330</x>
+      <y>100</y>
+      <width>440</width>
+      <height>500</height>
+     </rect>
+    </property>
+    <property name="frameShape">
+     <enum>QFrame::Shape::StyledPanel</enum>
+    </property>
+    <property name="frameShadow">
+     <enum>QFrame::Shadow::Raised</enum>
+    </property>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>45</y>
+       <width>360</width>
+       <height>45</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Workspace</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="subtitleLabel">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>95</y>
+       <width>380</width>
+       <height>30</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Sign in to manage your workspace</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>45</x>
+       <y>165</y>
+       <width>350</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Username</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit">
+     <property name="geometry">
+      <rect>
+       <x>45</x>
+       <y>195</y>
+       <width>350</width>
+       <height>48</height>
+      </rect>
+     </property>
+     <property name="placeholderText">
+      <string>Enter your username</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>45</x>
+       <y>270</y>
+       <width>350</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Password</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_2">
+     <property name="geometry">
+      <rect>
+       <x>45</x>
+       <y>300</y>
+       <width>350</width>
+       <height>48</height>
+      </rect>
+     </property>
+     <property name="echoMode">
+      <enum>QLineEdit::EchoMode::Password</enum>
+     </property>
+     <property name="placeholderText">
+      <string>Enter your password</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton">
+     <property name="geometry">
+      <rect>
+       <x>45</x>
+       <y>385</y>
+       <width>350</width>
+       <height>48</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>LOGIN</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

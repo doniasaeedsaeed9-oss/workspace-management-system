@@ -1,0 +1,11 @@
+build*/
+.cmake/
+.qtcreator/
+CMakeFiles/
+CMakeCache.txt
+*.user
+*.user.*
+qtcsettings.cmake
+workspace.db
+*.db
+gitignore..txt
